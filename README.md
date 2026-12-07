@@ -28,7 +28,7 @@ A full-stack maintenance complaint tracking platform for apartment societies. Re
 | Hosting | Render (free tier) | Live deployment |
 | Build tool | Maven (with wrapper) | Dependencies and packaging |
 
-> **Environment note:** Kafka only runs in the local Docker setup. Production uses the `prod` Spring profile, where Kafka is switched off and `ComplaintServiceImpl` calls the email service directly. Redis was removed from the application.
+> **Environment note:** Kafka only runs in the local Docker setup. Production uses the `prod` Spring profile, where Kafka is switched off and `ComplaintServiceImpl` calls the email service directly.
 
 ---
 
